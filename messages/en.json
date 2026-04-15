@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Tokyo Burger - Premium Handcrafted Burgers in Tokyo",
+    "description": "Experience the finest handcrafted burgers in the heart of Tokyo. Fresh ingredients, bold flavors, unforgettable taste."
+  },
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Tokyo Burger",
+    "subtitle": "Premium Handcrafted Burgers",
+    "description": "Fresh ingredients, bold flavors, and the spirit of Tokyo in every bite.",
+    "cta": "View Our Menu",
+    "ctaSecondary": "Find Us"
+  },
+  "home": {
+    "featuresTitle": "Why Tokyo Burger?",
+    "feature1Title": "Fresh Ingredients",
+    "feature1Description": "We source the finest wagyu beef and local organic vegetables daily from Tokyo's Tsukiji market.",
+    "feature2Title": "Crafted with Passion",
+    "feature2Description": "Every burger is handcrafted by our skilled chefs who bring years of culinary expertise.",
+    "feature3Title": "Unique Flavors",
+    "feature3Description": "Japanese-inspired recipes that blend traditional flavors with modern burger artistry."
+  },
+  "menu": {
+    "title": "Our Menu",
+    "subtitle": "Handcrafted burgers made with the finest ingredients",
+    "items": {
+      "classic": {
+        "name": "Tokyo Classic",
+        "description": "Wagyu beef patty, lettuce, tomato, pickles, and our signature sauce",
+        "price": "¥1,480"
+      },
+      "teriyaki": {
+        "name": "Teriyaki Bliss",
+        "description": "Wagyu beef with teriyaki glaze, grilled pineapple, and wasabi mayo",
+        "price": "¥1,680"
+      },
+      "shiitake": {
+        "name": "Shiitake Supreme",
+        "description": "Double patty with shiitake mushrooms, truffle oil, and aged cheddar",
+        "price": "¥1,880"
+      },
+      "yuzu": {
+        "name": "Yuzu Chicken",
+        "description": "Crispy chicken with yuzu kosho, shiso leaves, and daikon slaw",
+        "price": "¥1,380"
+      },
+      "matcha": {
+        "name": "Matcha Shake",
+        "description": "Premium Uji matcha blended with vanilla ice cream",
+        "price": "¥680"
+      },
+      "fries": {
+        "name": "Shichimi Fries",
+        "description": "Hand-cut fries seasoned with shichimi togarashi and nori salt",
+        "price": "¥480"
+      }
+    }
+  },
+  "about": {
+    "title": "Our Story",
+    "subtitle": "A passion for perfect burgers, born in Tokyo",
+    "story1": "Tokyo Burger was born from a simple idea: what if we combined the art of Japanese cuisine with the beloved American hamburger?",
+    "story2": "Founded in 2020, our restaurant sits in the vibrant heart of Shibuya. Every day, our chefs handcraft each burger using premium wagyu beef sourced from local farms and the freshest seasonal vegetables.",
+    "story3": "We believe that a great burger is more than just food — it's an experience. From the first bite to the last, we want every guest to taste the care, creativity, and passion that goes into everything we make.",
+    "valuesTitle": "Our Values",
+    "value1Title": "Quality First",
+    "value1Description": "We never compromise on ingredients. Every component is carefully selected for freshness and flavor.",
+    "value2Title": "Local & Sustainable",
+    "value2Description": "We partner with local farmers and suppliers to support our community and reduce our environmental footprint.",
+    "value3Title": "Innovation",
+    "value3Description": "We constantly explore new flavors and techniques, pushing the boundaries of what a burger can be."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We'd love to hear from you",
+    "addressLabel": "Address",
+    "address": "1-2-3 Shibuya, Shibuya-ku, Tokyo 150-0002",
+    "hoursLabel": "Hours",
+    "hours": "Mon-Fri: 11:00 - 22:00 / Sat-Sun: 10:00 - 23:00",
+    "phoneLabel": "Phone",
+    "phone": "03-1234-5678",
+    "emailLabel": "Email",
+    "email": "hello@tokyoburger.jp",
+    "formTitle": "Send Us a Message",
+    "nameField": "Name",
+    "emailField": "Email",
+    "messageField": "Message",
+    "submit": "Send Message"
+  },
+  "footer": {
+    "copyright": "© 2026 Tokyo Burger. All rights reserved.",
+    "tagline": "Premium Handcrafted Burgers in Tokyo"
+  }
+}
